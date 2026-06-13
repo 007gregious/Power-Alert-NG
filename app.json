@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "PowerAlert NG",
+    "slug": "poweralert-ng",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#E1F5EE"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "ng.poweralert.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "PowerAlert needs your location to show power status for your neighbourhood.",
+        "NSLocationAlwaysUsageDescription": "PowerAlert uses background location to auto-report outages when you're home."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#E1F5EE"
+      },
+      "package": "ng.poweralert.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE"
+      ],
+      "googleMapsApiKey": "YOUR_GOOGLE_MAPS_API_KEY_HERE"
+    },
+    "plugins": [
+      ["expo-location", {
+        "locationAlwaysAndWhenInUsePermission": "PowerAlert needs location to show your neighbourhood's power status."
+      }],
+      ["expo-notifications", {
+        "icon": "./assets/notification-icon.png",
+        "color": "#1D9E75"
+      }]
+    ],
+    "extra": {
+      "eas": { "projectId": "your-eas-project-id" }
+    }
+  }
+}
